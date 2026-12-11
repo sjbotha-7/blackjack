@@ -44,7 +44,7 @@ You win!
 
 ## History
 
-Built in Mar. 2026. 
+Original version built Mar. 2026 (code lost). Rebuilt Dec. 2026 with AI assistance. 
 
 ## Ideas for next steps
 
